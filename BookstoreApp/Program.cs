@@ -53,7 +53,7 @@ namespace BookstoreApp
 
             Console.WriteLine($"{data.Title} - {data.Price} - {data.Author.FullName} - {data.Category.Name}");
 
-            Console.WriteLine("\n--- Schema Verification ---");
+            Console.WriteLine(" Schema ");
             var authorMeta = db.Model.FindEntityType(typeof(Author))!;
             Console.WriteLine($"Table: {authorMeta.GetTableName()}");
             foreach (var p in authorMeta.GetProperties())
